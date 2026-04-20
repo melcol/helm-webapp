@@ -1,0 +1,27 @@
+replicaCount: 5
+
+image:
+  repository: devopsjourney1/mywebapp
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 31690
+
+resources:
+  requests:
+    memory: 16Mi
+    cpu: 50m
+  limits:
+    memory: 128Mi
+    cpu: 100m
+
+config:
+  BG_COLOR: '#12181b'
+  FONT_COLOR: '#FFFFFF'
+  CUSTOM_HEADER: 'Customized with a configmap!'
+
+nameOverride: ""
+fullnameOverride: ""

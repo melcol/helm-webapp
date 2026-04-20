@@ -1,0 +1,8 @@
+kind: ConfigMap
+apiVersion: v1
+metadata:
+  name: {{ include "webapp1.fullname" . }}-config
+data:
+  BG_COLOR: {{ .Values.config.BG_COLOR | quote }}
+  FONT_COLOR: {{ .Values.config.FONT_COLOR | quote }}
+  CUSTOM_HEADER: {{ .Values.config.CUSTOM_HEADER | quote }}
