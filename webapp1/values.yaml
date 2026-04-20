@@ -8,7 +8,7 @@ image:
 service:
   type: NodePort
   port: 80
-  nodePort: 31690
+  nodePort: 31691
 
 resources:
   requests:
